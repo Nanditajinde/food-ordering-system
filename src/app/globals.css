@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-purple: #9d4edd;
+  --color-brand-pink: #ff007f;
+  --color-brand-orange: #ff7b00;
+  
+  --color-dark-bg: #0c0a0f;
+  --color-dark-card: #15121e;
+  --color-dark-surface: #1d1a29;
+  --color-dark-border: #2c273d;
+  --color-neon-purple: #b5179e;
+  --color-neon-blue: #4cc9f0;
+  
+  --font-sans: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Custom resets and styling */
+:root {
+  background-color: #0c0a0f;
+  color: #f3f4f6;
+  color-scheme: dark;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+  background-color: #0c0a0f;
+  font-family: var(--font-sans);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0c0a0f;
+}
+::-webkit-scrollbar-thumb {
+  background: #2c273d;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9d4edd;
+}
+
+/* Neon Glow Utilities */
+.glow-purple {
+  box-shadow: 0 0 15px rgba(157, 78, 221, 0.4);
+}
+.glow-pink {
+  box-shadow: 0 0 15px rgba(255, 0, 127, 0.4);
+}
+.glow-orange {
+  box-shadow: 0 0 15px rgba(255, 123, 0, 0.4);
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+  background: rgba(21, 18, 30, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Keyframes for Chaos Mode Slot Machine Roll */
+@keyframes slotRoll {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-80%);
+  }
+}
+
+.animate-slot-roll {
+  animation: slotRoll 3s cubic-bezier(0.15, 0.85, 0.35, 1) forwards;
+}
+
+/* Custom hide scrollbars helper */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
