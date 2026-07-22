@@ -482,7 +482,7 @@ export default function MoodSwipe() {
                     {/* ETA badge */}
                     <span className="absolute bottom-3 left-3 px-3 py-1 bg-brand-purple/80 backdrop-blur-md text-white text-[10px] font-extrabold rounded-full flex items-center gap-1">
                       <Clock className="w-3 h-3" />
-                      {rest.eta || '20-25 mins'}
+                      {'20-25 mins'}
                     </span>
                   </div>
 
