@@ -495,7 +495,7 @@ export default function MoodSwipe() {
                     <div className="flex items-center gap-3 text-xs text-gray-400 font-semibold">
                       <span className="flex items-center gap-1 text-gray-300">
                         <MapPin className="w-3.5 h-3.5 text-brand-pink" />
-                        {rest.location || 'Bengaluru Central'}
+                        {'Bengaluru Central'}
                       </span>
                       <span>•</span>
                       <span className="text-brand-orange">{rest.cuisine || 'Fusion Special'}</span>
