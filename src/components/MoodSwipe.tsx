@@ -498,7 +498,7 @@ export default function MoodSwipe() {
                         {'Bengaluru Central'}
                       </span>
                       <span>•</span>
-                      <span className="text-brand-orange">{rest.cuisine || 'Fusion Special'}</span>
+                      <span className="text-brand-orange">{'Fusion Special'}</span>
                     </div>
 
                     <p className="text-xs text-gray-500 mt-1 line-clamp-2">
